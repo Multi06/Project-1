@@ -1,2 +1,2 @@
-# Project-1
-This is my first project for CS 104 where I created a personality test.
+# Character Personality Test
+This is my first project for CS 104 where I created a personality test based on characters I love and which one I think you'll be. It will ask you 10 questions and have different options from A to I. It'll give you the option to type in a letter, but make sure it's uppercase! In the end, it'll give you a character based on your answers, a description of the character and why I think you are this person, and the media of where they come from.
